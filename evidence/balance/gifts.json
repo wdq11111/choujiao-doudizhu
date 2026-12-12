@@ -1,0 +1,993 @@
+[
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 121,
+    "passed": [
+      910,
+      857,
+      726,
+      504,
+      349,
+      250,
+      167,
+      121
+    ],
+    "percent": [
+      91,
+      85.7,
+      72.6,
+      50.4,
+      34.9,
+      25,
+      16.7,
+      12.1
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 772,
+        "passed": 594,
+        "percent": 76.94
+      },
+      "baiban": {
+        "n": 729,
+        "passed": 635,
+        "percent": 87.11
+      },
+      "yapao": {
+        "n": 746,
+        "passed": 683,
+        "percent": 91.55
+      },
+      "gaoshou": {
+        "n": 703,
+        "passed": 674,
+        "percent": 95.87
+      },
+      "jinhuan": {
+        "n": 708,
+        "passed": 685,
+        "percent": 96.75
+      },
+      "danbao": {
+        "n": 726,
+        "passed": 613,
+        "percent": 84.44
+      }
+    },
+    "illegal": 0,
+    "plays": 241933,
+    "exceptions": 0,
+    "offset": 60000
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 130,
+    "passed": [
+      961,
+      926,
+      796,
+      569,
+      408,
+      286,
+      186,
+      130
+    ],
+    "percent": [
+      96.1,
+      92.6,
+      79.6,
+      56.9,
+      40.8,
+      28.6,
+      18.6,
+      13
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 809,
+        "passed": 645,
+        "percent": 79.73
+      },
+      "baiban": {
+        "n": 792,
+        "passed": 696,
+        "percent": 87.88
+      },
+      "yapao": {
+        "n": 812,
+        "passed": 755,
+        "percent": 92.98
+      },
+      "gaoshou": {
+        "n": 785,
+        "passed": 757,
+        "percent": 96.43
+      },
+      "jinhuan": {
+        "n": 775,
+        "passed": 745,
+        "percent": 96.13
+      },
+      "danbao": {
+        "n": 788,
+        "passed": 664,
+        "percent": 84.26
+      }
+    },
+    "illegal": 0,
+    "plays": 261626,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J01"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 130,
+    "passed": [
+      960,
+      927,
+      798,
+      563,
+      397,
+      286,
+      194,
+      130
+    ],
+    "percent": [
+      96,
+      92.7,
+      79.8,
+      56.3,
+      39.7,
+      28.6,
+      19.4,
+      13
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 796,
+        "passed": 657,
+        "percent": 82.54
+      },
+      "baiban": {
+        "n": 791,
+        "passed": 695,
+        "percent": 87.86
+      },
+      "yapao": {
+        "n": 805,
+        "passed": 752,
+        "percent": 93.42
+      },
+      "gaoshou": {
+        "n": 777,
+        "passed": 742,
+        "percent": 95.5
+      },
+      "jinhuan": {
+        "n": 784,
+        "passed": 743,
+        "percent": 94.77
+      },
+      "danbao": {
+        "n": 793,
+        "passed": 666,
+        "percent": 83.98
+      }
+    },
+    "illegal": 0,
+    "plays": 260894,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J02"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 105,
+    "passed": [
+      935,
+      890,
+      737,
+      487,
+      343,
+      233,
+      152,
+      105
+    ],
+    "percent": [
+      93.5,
+      89,
+      73.7,
+      48.7,
+      34.3,
+      23.3,
+      15.2,
+      10.5
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 748,
+        "passed": 596,
+        "percent": 79.68
+      },
+      "baiban": {
+        "n": 732,
+        "passed": 645,
+        "percent": 88.11
+      },
+      "yapao": {
+        "n": 745,
+        "passed": 684,
+        "percent": 91.81
+      },
+      "gaoshou": {
+        "n": 710,
+        "passed": 676,
+        "percent": 95.21
+      },
+      "jinhuan": {
+        "n": 712,
+        "passed": 677,
+        "percent": 95.08
+      },
+      "danbao": {
+        "n": 723,
+        "passed": 604,
+        "percent": 83.54
+      }
+    },
+    "illegal": 0,
+    "plays": 242034,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J03"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 129,
+    "passed": [
+      948,
+      909,
+      772,
+      550,
+      384,
+      273,
+      179,
+      129
+    ],
+    "percent": [
+      94.8,
+      90.9,
+      77.2,
+      55,
+      38.4,
+      27.3,
+      17.9,
+      12.9
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 803,
+        "passed": 621,
+        "percent": 77.33
+      },
+      "baiban": {
+        "n": 762,
+        "passed": 672,
+        "percent": 88.19
+      },
+      "yapao": {
+        "n": 783,
+        "passed": 730,
+        "percent": 93.23
+      },
+      "gaoshou": {
+        "n": 754,
+        "passed": 722,
+        "percent": 95.76
+      },
+      "jinhuan": {
+        "n": 770,
+        "passed": 741,
+        "percent": 96.23
+      },
+      "danbao": {
+        "n": 764,
+        "passed": 658,
+        "percent": 86.13
+      }
+    },
+    "illegal": 0,
+    "plays": 255642,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J04"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 203,
+    "passed": [
+      989,
+      969,
+      899,
+      715,
+      538,
+      403,
+      276,
+      203
+    ],
+    "percent": [
+      98.9,
+      96.9,
+      89.9,
+      71.5,
+      53.8,
+      40.3,
+      27.6,
+      20.3
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 922,
+        "passed": 797,
+        "percent": 86.44
+      },
+      "baiban": {
+        "n": 887,
+        "passed": 813,
+        "percent": 91.66
+      },
+      "yapao": {
+        "n": 916,
+        "passed": 874,
+        "percent": 95.41
+      },
+      "gaoshou": {
+        "n": 894,
+        "passed": 857,
+        "percent": 95.86
+      },
+      "jinhuan": {
+        "n": 902,
+        "passed": 880,
+        "percent": 97.56
+      },
+      "danbao": {
+        "n": 915,
+        "passed": 771,
+        "percent": 84.26
+      }
+    },
+    "illegal": 0,
+    "plays": 296273,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J05"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 140,
+    "passed": [
+      979,
+      948,
+      831,
+      595,
+      419,
+      298,
+      198,
+      140
+    ],
+    "percent": [
+      97.9,
+      94.8,
+      83.1,
+      59.5,
+      41.9,
+      29.8,
+      19.8,
+      14
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 842,
+        "passed": 701,
+        "percent": 83.25
+      },
+      "baiban": {
+        "n": 806,
+        "passed": 720,
+        "percent": 89.33
+      },
+      "yapao": {
+        "n": 814,
+        "passed": 768,
+        "percent": 94.35
+      },
+      "gaoshou": {
+        "n": 803,
+        "passed": 766,
+        "percent": 95.39
+      },
+      "jinhuan": {
+        "n": 803,
+        "passed": 773,
+        "percent": 96.26
+      },
+      "danbao": {
+        "n": 818,
+        "passed": 680,
+        "percent": 83.13
+      }
+    },
+    "illegal": 0,
+    "plays": 268028,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J06"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 63,
+    "passed": [
+      916,
+      851,
+      658,
+      390,
+      245,
+      160,
+      94,
+      63
+    ],
+    "percent": [
+      91.6,
+      85.1,
+      65.8,
+      39,
+      24.5,
+      16,
+      9.4,
+      6.3
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 682,
+        "passed": 506,
+        "percent": 74.19
+      },
+      "baiban": {
+        "n": 651,
+        "passed": 554,
+        "percent": 85.1
+      },
+      "yapao": {
+        "n": 659,
+        "passed": 602,
+        "percent": 91.35
+      },
+      "gaoshou": {
+        "n": 624,
+        "passed": 591,
+        "percent": 94.71
+      },
+      "jinhuan": {
+        "n": 633,
+        "passed": 602,
+        "percent": 95.1
+      },
+      "danbao": {
+        "n": 630,
+        "passed": 522,
+        "percent": 82.86
+      }
+    },
+    "illegal": 0,
+    "plays": 217304,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J07"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 77,
+    "passed": [
+      925,
+      861,
+      678,
+      423,
+      283,
+      188,
+      119,
+      77
+    ],
+    "percent": [
+      92.5,
+      86.1,
+      67.8,
+      42.3,
+      28.3,
+      18.8,
+      11.9,
+      7.7
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 701,
+        "passed": 541,
+        "percent": 77.18
+      },
+      "baiban": {
+        "n": 676,
+        "passed": 589,
+        "percent": 87.13
+      },
+      "yapao": {
+        "n": 688,
+        "passed": 626,
+        "percent": 90.99
+      },
+      "gaoshou": {
+        "n": 649,
+        "passed": 616,
+        "percent": 94.92
+      },
+      "jinhuan": {
+        "n": 655,
+        "passed": 624,
+        "percent": 95.27
+      },
+      "danbao": {
+        "n": 662,
+        "passed": 558,
+        "percent": 84.29
+      }
+    },
+    "illegal": 0,
+    "plays": 225417,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J08"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 155,
+    "passed": [
+      983,
+      960,
+      839,
+      609,
+      442,
+      310,
+      221,
+      155
+    ],
+    "percent": [
+      98.3,
+      96,
+      83.9,
+      60.9,
+      44.2,
+      31,
+      22.1,
+      15.5
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 857,
+        "passed": 715,
+        "percent": 83.43
+      },
+      "baiban": {
+        "n": 818,
+        "passed": 735,
+        "percent": 89.85
+      },
+      "yapao": {
+        "n": 840,
+        "passed": 776,
+        "percent": 92.38
+      },
+      "gaoshou": {
+        "n": 810,
+        "passed": 770,
+        "percent": 95.06
+      },
+      "jinhuan": {
+        "n": 828,
+        "passed": 798,
+        "percent": 96.38
+      },
+      "danbao": {
+        "n": 830,
+        "passed": 725,
+        "percent": 87.35
+      }
+    },
+    "illegal": 0,
+    "plays": 273258,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J09"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 91,
+    "passed": [
+      932,
+      870,
+      704,
+      453,
+      290,
+      204,
+      127,
+      91
+    ],
+    "percent": [
+      93.2,
+      87,
+      70.4,
+      45.3,
+      29,
+      20.4,
+      12.7,
+      9.1
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 744,
+        "passed": 557,
+        "percent": 74.87
+      },
+      "baiban": {
+        "n": 697,
+        "passed": 594,
+        "percent": 85.22
+      },
+      "yapao": {
+        "n": 712,
+        "passed": 644,
+        "percent": 90.45
+      },
+      "gaoshou": {
+        "n": 672,
+        "passed": 645,
+        "percent": 95.98
+      },
+      "jinhuan": {
+        "n": 700,
+        "passed": 658,
+        "percent": 94
+      },
+      "danbao": {
+        "n": 666,
+        "passed": 573,
+        "percent": 86.04
+      }
+    },
+    "illegal": 0,
+    "plays": 230226,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J10"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 50,
+    "passed": [
+      903,
+      828,
+      616,
+      376,
+      227,
+      129,
+      75,
+      50
+    ],
+    "percent": [
+      90.3,
+      82.8,
+      61.6,
+      37.6,
+      22.7,
+      12.9,
+      7.5,
+      5
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 667,
+        "passed": 450,
+        "percent": 67.47
+      },
+      "baiban": {
+        "n": 624,
+        "passed": 539,
+        "percent": 86.38
+      },
+      "yapao": {
+        "n": 640,
+        "passed": 582,
+        "percent": 90.94
+      },
+      "gaoshou": {
+        "n": 599,
+        "passed": 568,
+        "percent": 94.82
+      },
+      "jinhuan": {
+        "n": 596,
+        "passed": 562,
+        "percent": 94.3
+      },
+      "danbao": {
+        "n": 589,
+        "passed": 503,
+        "percent": 85.4
+      }
+    },
+    "illegal": 0,
+    "plays": 200135,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J11"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 62,
+    "passed": [
+      915,
+      839,
+      652,
+      406,
+      261,
+      171,
+      91,
+      62
+    ],
+    "percent": [
+      91.5,
+      83.9,
+      65.2,
+      40.6,
+      26.1,
+      17.1,
+      9.1,
+      6.2
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 702,
+        "passed": 509,
+        "percent": 72.51
+      },
+      "baiban": {
+        "n": 652,
+        "passed": 564,
+        "percent": 86.5
+      },
+      "yapao": {
+        "n": 655,
+        "passed": 598,
+        "percent": 91.3
+      },
+      "gaoshou": {
+        "n": 633,
+        "passed": 596,
+        "percent": 94.15
+      },
+      "jinhuan": {
+        "n": 633,
+        "passed": 600,
+        "percent": 94.79
+      },
+      "danbao": {
+        "n": 636,
+        "passed": 530,
+        "percent": 83.33
+      }
+    },
+    "illegal": 0,
+    "plays": 218116,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J12"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 78,
+    "passed": [
+      928,
+      867,
+      687,
+      471,
+      316,
+      205,
+      119,
+      78
+    ],
+    "percent": [
+      92.8,
+      86.7,
+      68.7,
+      47.1,
+      31.6,
+      20.5,
+      11.9,
+      7.8
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 740,
+        "passed": 562,
+        "percent": 75.95
+      },
+      "baiban": {
+        "n": 696,
+        "passed": 609,
+        "percent": 87.5
+      },
+      "yapao": {
+        "n": 704,
+        "passed": 635,
+        "percent": 90.2
+      },
+      "gaoshou": {
+        "n": 679,
+        "passed": 643,
+        "percent": 94.7
+      },
+      "jinhuan": {
+        "n": 682,
+        "passed": 651,
+        "percent": 95.45
+      },
+      "danbao": {
+        "n": 684,
+        "passed": 571,
+        "percent": 83.48
+      }
+    },
+    "illegal": 0,
+    "plays": 218848,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J13"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 92,
+    "passed": [
+      926,
+      880,
+      720,
+      468,
+      315,
+      210,
+      128,
+      92
+    ],
+    "percent": [
+      92.6,
+      88,
+      72,
+      46.8,
+      31.5,
+      21,
+      12.8,
+      9.2
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 748,
+        "passed": 563,
+        "percent": 75.27
+      },
+      "baiban": {
+        "n": 690,
+        "passed": 605,
+        "percent": 87.68
+      },
+      "yapao": {
+        "n": 717,
+        "passed": 666,
+        "percent": 92.89
+      },
+      "gaoshou": {
+        "n": 696,
+        "passed": 660,
+        "percent": 94.83
+      },
+      "jinhuan": {
+        "n": 688,
+        "passed": 662,
+        "percent": 96.22
+      },
+      "danbao": {
+        "n": 707,
+        "passed": 583,
+        "percent": 82.46
+      }
+    },
+    "illegal": 0,
+    "plays": 235326,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J14"
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 92,
+    "passed": [
+      920,
+      852,
+      681,
+      454,
+      317,
+      217,
+      139,
+      92
+    ],
+    "percent": [
+      92,
+      85.2,
+      68.1,
+      45.4,
+      31.7,
+      21.7,
+      13.9,
+      9.2
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 736,
+        "passed": 562,
+        "percent": 76.36
+      },
+      "baiban": {
+        "n": 700,
+        "passed": 606,
+        "percent": 86.57
+      },
+      "yapao": {
+        "n": 717,
+        "passed": 654,
+        "percent": 91.21
+      },
+      "gaoshou": {
+        "n": 665,
+        "passed": 637,
+        "percent": 95.79
+      },
+      "jinhuan": {
+        "n": 675,
+        "passed": 637,
+        "percent": 94.37
+      },
+      "danbao": {
+        "n": 678,
+        "passed": 576,
+        "percent": 84.96
+      }
+    },
+    "illegal": 0,
+    "plays": 231299,
+    "exceptions": 0,
+    "offset": 60000,
+    "gift": "J15"
+  }
+]

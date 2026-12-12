@@ -1,0 +1,26 @@
+clean file:// seed=425, AI timer accelerated 500ms -> 1ms, storage initially empty
+step 76 826 / 300 game select 2 铜钱
+step 145 547 / 500 game select 1 铜钱
+step 203 938 / 820 game select 4 铜钱
+step 258 1502 / 850 game select 5 铜钱
+step 326 1994 / 1050 game select 2 铜钱
+step 401 2405 / 1100 game select 3 铜钱
+step 445 1709 / 1350 game select 5 铜钱
+step 503 4635 / 1600 game select 6 铜钱
+step 554 4623 / 1650 game select 14 铜钱
+step 612 5005 / 2050 game select 15 铜钱
+step 667 9262 / 2250 game select 23 铜钱
+step 722 3270 / 2300 game select 28 铜钱
+step 783 5481 / 2500 game select 32 铜钱
+step 836 6087 / 2700 game select 40 铜钱
+step 914 6187 / 2750 game select 49 铜钱
+step 981 7377 / 2850 game select 58 铜钱
+step 1048 7287 / 3100 game select 63 铜钱
+step 1126 9791 / 3250 game select 71 铜钱
+step 1193 10213 / 3450 game select 80 铜钱
+step 1263 13650 / 3650 game select 90 铜钱
+step 1341 12045 / 3700 game select 99 铜钱
+step 1397 7613 / 3900 game select 106 铜钱
+step 1464 12931 / 4100 game select 116 铜钱
+step 1527 13166 / 4200 game won 130 铜钱
+24/24 screens reached, 23 shops, 1527 actions, both slots cleared, page errors=0

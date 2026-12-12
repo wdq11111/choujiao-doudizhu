@@ -1,0 +1,12 @@
+Content-Encoding: gzip
+Vary: Accept-Encoding
+12.8.2 undefined [ [ 'performance', 0.99 ], [ 'accessibility', 1 ] ]
+uses-long-cache-ttl 0.5 9 resources found
+render-blocking-resources 0 Est savings of 150 ms
+unused-javascript 0 Est savings of 31 KiB
+uses-responsive-images 0 Est savings of 98 KiB
+cache-insight 0 Est savings of 374 KiB
+image-delivery-insight 0 Est savings of 206 KiB
+lcp-discovery-insight 0 
+network-dependency-tree-insight 0 
+render-blocking-insight 0 Est savings of 150 ms

@@ -1,0 +1,185 @@
+[
+  {
+    "policy": "nobuy",
+    "n": 1000,
+    "wins": 0,
+    "passed": [
+      740,
+      142,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "percent": [
+      74,
+      14.2,
+      0.1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 257,
+        "passed": 95,
+        "percent": 36.96
+      },
+      "baiban": {
+        "n": 231,
+        "passed": 116,
+        "percent": 50.22
+      },
+      "yapao": {
+        "n": 220,
+        "passed": 140,
+        "percent": 63.64
+      },
+      "gaoshou": {
+        "n": 246,
+        "passed": 193,
+        "percent": 78.46
+      },
+      "jinhuan": {
+        "n": 225,
+        "passed": 191,
+        "percent": 84.89
+      },
+      "danbao": {
+        "n": 247,
+        "passed": 148,
+        "percent": 59.92
+      }
+    },
+    "illegal": 0,
+    "plays": 89871,
+    "exceptions": 0,
+    "offset": 50000
+  },
+  {
+    "policy": "random",
+    "n": 1000,
+    "wins": 124,
+    "passed": [
+      925,
+      871,
+      757,
+      526,
+      353,
+      241,
+      172,
+      124
+    ],
+    "percent": [
+      92.5,
+      87.1,
+      75.7,
+      52.6,
+      35.3,
+      24.1,
+      17.2,
+      12.4
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 766,
+        "passed": 603,
+        "percent": 78.72
+      },
+      "baiban": {
+        "n": 753,
+        "passed": 680,
+        "percent": 90.31
+      },
+      "yapao": {
+        "n": 738,
+        "passed": 666,
+        "percent": 90.24
+      },
+      "gaoshou": {
+        "n": 742,
+        "passed": 703,
+        "percent": 94.74
+      },
+      "jinhuan": {
+        "n": 730,
+        "passed": 697,
+        "percent": 95.48
+      },
+      "danbao": {
+        "n": 724,
+        "passed": 620,
+        "percent": 85.64
+      }
+    },
+    "illegal": 0,
+    "plays": 244867,
+    "exceptions": 0,
+    "offset": 50000
+  },
+  {
+    "policy": "greedy",
+    "n": 1000,
+    "wins": 192,
+    "passed": [
+      966,
+      913,
+      847,
+      694,
+      548,
+      395,
+      277,
+      192
+    ],
+    "percent": [
+      96.6,
+      91.3,
+      84.7,
+      69.4,
+      54.8,
+      39.5,
+      27.7,
+      19.2
+    ],
+    "boss": {
+      "duanlong": {
+        "n": 908,
+        "passed": 785,
+        "percent": 86.45
+      },
+      "baiban": {
+        "n": 873,
+        "passed": 800,
+        "percent": 91.64
+      },
+      "yapao": {
+        "n": 862,
+        "passed": 808,
+        "percent": 93.74
+      },
+      "gaoshou": {
+        "n": 892,
+        "passed": 858,
+        "percent": 96.19
+      },
+      "jinhuan": {
+        "n": 876,
+        "passed": 840,
+        "percent": 95.89
+      },
+      "danbao": {
+        "n": 880,
+        "passed": 741,
+        "percent": 84.2
+      }
+    },
+    "illegal": 0,
+    "plays": 289501,
+    "exceptions": 0,
+    "offset": 50000
+  }
+]

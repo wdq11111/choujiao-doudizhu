@@ -1,0 +1,25 @@
+1 small  826 300 settle 9 -
+1 big J03 547 500 settle 8 -
+1 boss J03,J02 938 820 settle 8 danbao
+2 small J03,J02,J04 1502 850 settle 9 -
+2 big J03,J02,J04,J05 1994 1050 settle 12 -
+2 boss J03,J02,J04,J05,J13 2405 1100 settle 9 jinhuan
+3 small J03,J02,J04,J05,J13 1709 1350 settle 8 -
+3 big J03,J02,J04,J05,J13 4635 1600 settle 12 -
+3 boss J03,J02,J04,J05,J13 4623 1650 settle 14 duanlong
+4 small J03,J02,J04,J05,J13 5005 2050 settle 21 -
+4 big J03,J02,J04,J05,J13 9262 2250 settle 26 -
+4 boss J03,J02,J04,J05,J13 3270 2300 settle 34 baiban
+5 small J03,J02,J04,J05,J13 5481 2500 settle 38 -
+5 big J03,J02,J04,J05,J13 6087 2700 settle 43 -
+5 boss J03,J02,J04,J05,J13 6187 2750 settle 52 gaoshou
+6 small J03,J02,J04,J05,J13 7377 2850 settle 61 -
+6 big J03,J02,J04,J05,J13 7287 3100 settle 69 -
+6 boss J03,J02,J04,J05,J13 9791 3250 settle 77 yapao
+7 small J03,J02,J04,J05,J13 10213 3450 settle 83 -
+7 big J03,J02,J04,J05,J13 13650 3650 settle 93 -
+7 boss J03,J02,J04,J05,J13 12045 3700 settle 102 gaoshou
+8 small J03,J02,J04,J05,J13 7613 3900 settle 109 -
+8 big J03,J02,J04,J05,J13 12931 4100 settle 119 -
+8 boss J03,J02,J04,J05,J13 13166 4200 won 130 yapao
+seed=425 won actions=1527

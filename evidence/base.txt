@@ -1,0 +1,18 @@
+
+> choujiao-ddz@1.0.0-rc.2 sim
+> node --import tsx scripts/sim.ts --runs 1000
+
+seeds 1 .. 1000
+nobuy runs=1000 exceptions=0 illegal=0 checked=88306 wins=0
+ante cumulative % 70.8 | 15 | 0.5 | 0 | 0 | 0 | 0 | 0
+random runs=1000 exceptions=0 illegal=0 checked=242163 wins=112
+ante cumulative % 90.9 | 86.8 | 76.3 | 51.6 | 35.6 | 23.5 | 15.9 | 11.2
+greedy runs=1000 exceptions=0 illegal=0 checked=284229 wins=187
+ante cumulative % 94.9 | 90.1 | 83.2 | 69 | 51.3 | 38.7 | 27.2 | 18.7
+boss % (passed/entered) | nobuy | random | greedy
+duanlong 30.92 (81/262) | 79.16 (600/758) | 86.26 (772/895)
+baiban 49.33 (111/225) | 88.94 (627/705) | 91.37 (783/857)
+yapao 63.83 (150/235) | 91.78 (681/742) | 94.69 (802/847)
+gaoshou 80.52 (186/231) | 95.94 (686/715) | 96.8 (817/844)
+jinhuan 83.19 (188/226) | 95.97 (714/744) | 96.11 (841/875)
+danbao 63.09 (147/233) | 81.88 (610/745) | 82.11 (716/872)

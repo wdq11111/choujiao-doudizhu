@@ -1,0 +1,4 @@
+full blocked: preview displayed
+v1 notice visible; both slots empty
+v2 notice visible; both slots empty
+full table decoded; v3 persisted and resumed; errors=0

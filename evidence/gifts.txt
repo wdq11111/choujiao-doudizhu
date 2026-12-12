@@ -1,0 +1,37 @@
+
+> choujiao-ddz@1.0.0-rc.2 sim
+> node --import tsx scripts/sim.ts --gifts
+
+seeds 60001 .. 61000
+completed baseline 121
+completed J05 203
+completed J03 105
+completed J02 130
+completed J01 130
+completed J04 129
+completed J06 140
+completed J07 63
+completed J08 77
+completed J10 91
+completed J11 50
+completed J12 62
+completed J09 155
+completed J14 92
+completed J13 78
+completed J15 92
+baseline 12.1% 0pp  exceptions=0 illegal=0
+J01 算盘先生 13% 0.9pp  exceptions=0 illegal=0
+J02 对联书生 13% 0.9pp  exceptions=0 illegal=0
+J03 桃园三兄弟 10.5% -1.6pp  exceptions=0 illegal=0
+J04 顺风镖师 12.9% 0.8pp  exceptions=0 illegal=0
+J05 记牌老太 20.3% 8.2pp  exceptions=0 illegal=0
+J06 跟屁虫 14% 1.9pp  exceptions=0 illegal=0
+J07 爆竹匠 6.3% -5.8pp FLAG exceptions=0 illegal=0
+J08 压轴名角 7.7% -4.4pp  exceptions=0 illegal=0
+J09 春风得意 15.5% 3.4pp  exceptions=0 illegal=0
+J10 抢庄二叔 9.1% -3pp  exceptions=0 illegal=0
+J11 长龙 5% -7.1pp FLAG exceptions=0 illegal=0
+J12 四喜临门 6.2% -5.9pp FLAG exceptions=0 illegal=0
+J13 歪对 7.8% -4.3pp  exceptions=0 illegal=0
+J14 偷梁换柱 9.2% -2.9pp  exceptions=0 illegal=0
+J15 变脸 9.2% -2.9pp  exceptions=0 illegal=0

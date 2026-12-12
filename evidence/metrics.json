@@ -1,0 +1,8 @@
+{
+  "lighthouseVersion": "12.8.2",
+  "formFactor": "mobile",
+  "performance": 0.99,
+  "accessibility": 1,
+  "FCP": 1260.131,
+  "LCP": 2164.1965
+}

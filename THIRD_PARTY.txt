@@ -1,0 +1,149 @@
+react 18.3.1 MIT https://registry.npmjs.org/react/-/react-18.3.1.tgz
+MIT License
+
+Copyright (c) Facebook, Inc. and its affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+react-dom 18.3.1 MIT https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz
+MIT License
+
+Copyright (c) Facebook, Inc. and its affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+scheduler 0.23.2 MIT https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz
+MIT License
+
+Copyright (c) Facebook, Inc. and its affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+vite 6.4.6 MIT https://registry.npmjs.org/vite/-/vite-6.4.6.tgz
+# Vite core license
+Vite is released under the MIT license:
+
+MIT License
+
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# Licenses of bundled dependencies
+The published Vite artifact additionally contains code with the following licenses:
+Apache-2.0, BSD-2-Clause, CC0-1.0, ISC, MIT
+
+# Bundled dependencies:
+
+vitest 3.2.7 MIT https://registry.npmjs.org/vitest/-/vitest-3.2.7.tgz
+tsx 4.23.15 MIT https://registry.npmjs.org/tsx/-/tsx-4.23.15.tgz
+@types/react 18.3.32 MIT https://registry.npmjs.org/@types/react/-/react-18.3.32.tgz
+@types/react-dom 18.3.7 MIT https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz
+@types/node 20.19.43 MIT https://registry.npmjs.org/@types/node/-/node-20.19.43.tgz
+typescript 5.8.3 Apache-2.0 https://registry.npmjs.org/typescript/-/typescript-5.8.3.tgz
+自有 AI 生成素材（Yir / gpt-image-2.6-sunburst），可在本项目中自由使用。
+
+RC.1 素材清单
+美术继承第 2 轮项目原件。下列链接为包内相对路径，原始来源为项目方提供的 choujiao-art-webp.zip。沿用 R2 许可声明，项目自有、可在本项目中使用，未提供外部公开许可链接。未变更图像内容。
+./public/assets/card_back.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j01_suanpan.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j02_duilian.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j03_taoyuan.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j04_biaoshi.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j05_laotai.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j06_genpichong.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j07_baozhu.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j08_yazhou.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j09_chunfeng.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j10_qiangzhuang.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j11_changlong.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j12_sixi.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j13_waidui.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j14_touliang.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/joker_j15_bianlian.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+./public/assets/table_bg.webp | Yir / gpt-image-2.6-sunburst | 项目自有，限本项目授权范围
+
+项目内绘制的矢量图标、面具和界面图形
+./src/ui/Art.tsx、./src/ui/main.tsx、./src/ui/Board.tsx、./src/ui/Inventory.tsx、./src/ui/style.css、./src/ui/run.css、./src/ui/rc.css | 本项目原创，项目内使用。字体取设备系统字体，无随包分发的字体文件。
+
+声音
+七段原创合成音色由本项目代码生成。没有外部采样、音频文件或背景音乐。以下每项的音色参数和合成声音均采用 CC0 1.0。源代码链接指向本包中的声明位置。
+play 出牌 | ./src/ui/audio.ts#L4 | 自制 Web Audio | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+beat 压制 | ./src/ui/audio.ts#L8 | 自制 Web Audio | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+bomb 炸弹 | ./src/ui/audio.ts#L12 | 自制 Web Audio | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+joker 丑角触发 | ./src/ui/audio.ts#L17 | 自制 Web Audio | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+clear 过关 | ./src/ui/audio.ts#L21 | 自制 Web Audio | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+fail 失败 | ./src/ui/audio.ts#L27 | 自制 Web Audio | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+buy 购买 | ./src/ui/audio.ts#L32 | 自制 Web Audio | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+RC.2 响应式图片，由 scripts/previews.sh 从相同目录的原图生成，继承项目自有素材授权。ImageMagick 为离线构建工具，未打包。
+./public/assets/intro_card_back.webp ← card_back.webp | Yir / gpt-image-2.6-sunburst | 本项目使用
+./public/assets/intro_joker_j01_suanpan.webp ← joker_j01_suanpan.webp | Yir / gpt-image-2.6-sunburst | 本项目使用
+./public/assets/intro_joker_j03_taoyuan.webp ← joker_j03_taoyuan.webp | Yir / gpt-image-2.6-sunburst | 本项目使用
+./public/assets/intro_joker_j04_biaoshi.webp ← joker_j04_biaoshi.webp | Yir / gpt-image-2.6-sunburst | 本项目使用
+./public/assets/intro_joker_j05_laotai.webp ← joker_j05_laotai.webp | Yir / gpt-image-2.6-sunburst | 本项目使用
+./public/assets/table_tiny.webp ← table_bg.webp | Yir / gpt-image-2.6-sunburst | 本项目使用
