@@ -1,6 +1,6 @@
 # 丑角斗地主 1.0.0-rc.2
 
-> 离线试玩包：release/Choujiao-1.0.0-rc.2.html（下载后用浏览器打开）。
+> 在线试玩：https://wdq11111.github.io/choujiao-doudizhu/ 。离线试玩包：release/Choujiao-1.0.0-rc.2.html（下载后用浏览器打开）。
 
 打开 dist/Choujiao.html 离线试玩。静态目录以 dist/index.html 为入口，保留 assets。访问时会在当前来源清除识别为 v1 和 v2 的旧进度。若需保留 rc.1 进度，请使用不同浏览器配置或独立来源。没有新增玩法或上线。
 
